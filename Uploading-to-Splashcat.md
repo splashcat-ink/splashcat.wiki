@@ -25,6 +25,10 @@ The `battle` key contains the battle's details. This is easiest seen here https:
 
 The raw JSON schema is at https://splashcat.ink/battles/api/schemas/splashcat.schema.json
 
+## Improving Performance
+
+For `POST` requests to Splashcat, requests should include a `fly-prefer-region` header set to `iad`. This reduces latency by preventing the request from having to be replayed by a machine in the user's region. [See Fly.io documentation for details.](https://fly.io/docs/reference/dynamic-request-routing/#the-fly-prefer-region-request-header)
+
 ## Listing uploaded battles
 
 The endpoint `https://splashcat.ink/battles/api/recent/` requires the same authorization header as above. It returns a JSON object containing the SplatNet 3 battle ids submitted above.
@@ -34,8 +38,8 @@ This should be use to prevent sending of duplicate data.
 ```json5
 {
   "battle_ids": [
-    "u-aqakx57moksseibsznmm_20230612T194428Z",
-    "u-aqakx57moksseibsznmm_20230612T194153Z",
+    "20230703T043931_6d940bc6-705d-4164-bd03-f53f4b3091e2",
+    "20230703T043135_b537fec0-cf59-4868-8687-661be1d4bef2",
     "..."
   ]
 }
