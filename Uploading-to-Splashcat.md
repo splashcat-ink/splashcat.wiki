@@ -5,7 +5,7 @@ Splashcat's ingest endpoint is at `https://splashcat.ink/battles/api/upload/`. I
 Valid content types are `application/json` and `application/x-msgpack`/`application/x-messagepack`. In the case of the latter, the request body must be encoded using MessagePack. 
 
 Requests must be authenticated using an API Key. This key can be obtained by logging in to Splashcat and going to the [settings page](https://splashcat.ink/users/settings/).
-API Keys are sent on HTTP headers as `Authorization: Bearer <API Key>`. 
+API Keys are sent in HTTP headers as `Authorization: Bearer <API Key>`. 
 
 The request body can contain the following parameters. 
 
