@@ -21,7 +21,7 @@ The request body can contain the following parameters.
 }
 ```
 
-The `battle` key contains the battle's details. This is easiest seen here https://json-schema.app/view/%23?url=https%3A%2F%2Fsplashcat.ink%2Fbattles%2Fapi%2Fschemas%2Fsplashcat.schema.json
+The `battle` key contains the battle's details. This is easiest seen here https://json-schema.app/view/%23?url=https://raw.githubusercontent.com/splashcat-ink/splashcat/main/battles/format_schemas/splashcat.schema.json
 
 The raw JSON schema is at https://splashcat.ink/battles/api/schemas/splashcat.schema.json
 
